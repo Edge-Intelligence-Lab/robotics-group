@@ -69,7 +69,5 @@
 [data-theme="dark"] main :is(p, li) { color: var(--text); }
 [data-theme="dark"] .study-header + main a { color: var(--blue); }
 [data-theme="dark"] .brand img { background: white; border-radius: 5px; }
-[data-theme="dark"] .hero-actions .join-link,
-[data-theme="dark"] #join .apply-button { background: #205a98; }
-[data-theme="dark"] .hero-actions .join-link:hover,
-[data-theme="dark"] #join .apply-button:hover { background: #276bb2; }
+[data-theme="dark"] .primary-button { background: #205a98; }
+[data-theme="dark"] .primary-button:hover { background: #276bb2; }
